@@ -61,3 +61,7 @@ descriptive; correctness is carried by the checked theorem types.
 
 Apache License 2.0. See `LICENSE`.
 
+## Citation
+
+Release metadata is provided in `CITATION.cff`.
+

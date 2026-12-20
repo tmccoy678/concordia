@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or formal result, please cite it using the metadata below."
+title: "Concordia: Five classical arithmetic statements assembled in Lean"
+type: software
+authors:
+  - family-names: "Westfall-McCoy"
+    given-names: "Taylor"
+repository-code: "https://github.com/tmccoy678/concordia"
+license: "Apache-2.0"
+version: "1.0.0"
+date-released: "2026-12-20"
+abstract: >-
+  A Lean-checked conjunction of constructive multi-modulus Chinese remainder
+  reconstruction, finite integer Hensel lifting, finite-field multiplicative
+  cyclicity, Euler's criterion, and quadratic reciprocity.
