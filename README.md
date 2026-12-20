@@ -45,6 +45,18 @@ authorities. The finite integer Hensel induction and the exact conjunction
 interface are included here as reusable Lean source. Mathematical names are
 descriptive; correctness is carried by the checked theorem types.
 
+## Related checked work
+
+- [Less Than Epoch-Making](https://github.com/tmccoy678/less-than-epoch-making)
+  provides the public exact-grammar and scholarly foundation.
+- [Oriented Six-Port Law](https://github.com/tmccoy678/oriented-six-port-law)
+  develops independent finite return, handedness, and reconstruction laws.
+- [Riemann Green Spiral](https://github.com/tmccoy678/riemann-green-spiral)
+  carries a separate checked six-port and empirical field lineage; Concordia
+  does not extend its empirical Riemann claims.
+- [Roman Abacus](https://github.com/tmccoy678/roman-abacus) proves an independent
+  finite carrier/frame/decoder body on dodecahedral incidence geometry.
+
 ## License
 
 Apache License 2.0. See `LICENSE`.
